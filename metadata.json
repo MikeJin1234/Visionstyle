@@ -1,0 +1,7 @@
+{
+  "name": "VisionStyle - AI Face Shape & Eyewear Finder",
+  "description": "An AI-powered application that analyzes your face shape through your camera and recommends the perfect glasses styles tailored specifically for you.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
